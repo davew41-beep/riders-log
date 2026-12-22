@@ -1,4 +1,4 @@
-# DW RIDERS LOG - BETA 0.01
+# DW RIDERS LOG BETA 0.01 - Windows and Android
 
 Free Windows and Android logbook for **any** kind of riding: motocross, supercross, mini bikes and everything between. Log race days, practice days and training days for every rider in the family - no matter how many riders or classes show up on the day.
 
