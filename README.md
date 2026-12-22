@@ -58,6 +58,27 @@ Everything stays on your own device. No account, no cloud, no internet. Add your
 <p align="center">
   ![Costs dashboard](screenshots/05-costs-dashboard.jpg)
 </p>
+Android:
+
+<p align="center">
+  <img src="screenshots/android-01-splash.jpg" alt="Android startup splash with donate box" width="300">
+</p>
+
+<p align="center">
+  <img src="screenshots/android-02-home.jpg" alt="Android home screen" width="300">
+</p>
+
+<p align="center">
+  <img src="screenshots/android-03-training-day.jpg" alt="Android training day costs" width="300">
+</p>
+
+<p align="center">
+  <img src="screenshots/android-04-costs.jpg" alt="Android costs dashboard" width="300">
+</p>
+
+<p align="center">
+  <img src="screenshots/android-05-bikes.jpg" alt="Android bikes and maintenance" width="300">
+</p>
 
 ---
 
