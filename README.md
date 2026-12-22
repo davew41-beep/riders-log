@@ -15,7 +15,7 @@ Everything stays on your own device. No account, no cloud, no internet. Add your
 - **Sponsors:** year-by-year fund accounts plus annual credits; balances drop by exactly what is used, never below zero from the app.
 - **Reports:** today, month and season, by-month (all time), by-year, by-track and per-rider money, plus Excel (CSV) export and full backup export/import.
 
-## Screenshots
+## What it looks like
 
 ![Startup splash](screenshots/01-splash.jpg)
 ![Home with fire logo](screenshots/02-home-fire-logo.jpg)
@@ -33,13 +33,39 @@ Go to [Releases](../../releases/tag/beta-0.01) and take **`DW_RIDERS_LOG_Setup_B
 
 Android: take **`DW_Riders_Log_BETA_0.01.apk`** ([direct link](https://github.com/davew41-beep/riders-log/releases/download/beta-0.01/DW_Riders_Log_BETA_0.01.apk)). Copy it to your phone and allow install from this source in Android settings.
 
-**A note about the blue box.** Windows may say "Windows protected your PC" because this is a small free app with no paid certificate. Click **More info**, then **Run anyway**. That is normal.
+**A note about the blue box.** Windows may say "Windows protected your PC",
+because the setup is not signed with a paid certificate. Click **More info**, then
+**Run anyway**. That is normal for a small free app.
 
-Fresh installs start completely blank: no riders, bikes, sponsors or dollars - just the starter list of 47 tracks. Your data lives in a `DW Riders Log Data` folder beside the program. Back that folder up (or use MY LOG > EXPORT BACKUP inside the app). Uninstall asks about backing up that folder first and shows you the path - it never deletes your logbook on its own.
+---
 
-## Donate
+## What you need
 
-Free for riders. If it helps you at the track, send something back:
-https://account.venmo.com/u/Davew41
+- Windows 10 or 11, 64-bit.
+- Android 5.0 or newer for the phone app.
+- Room for your logbook: a `DW Riders Log Data` folder beside the program
+  on Windows, app storage on Android. Fresh installs start blank, with a
+  starter list of 47 tracks.
 
-BETA: early testing build. Source code is **not** published in this repo - binaries only.
+## Updates
+
+Download the new zip from [Releases](../../releases/latest), unzip it, and run
+the setup over the top. Your `DW Riders Log Data` folder stays where it is -
+the setup never touches it. On Android, install the new APK over the old one;
+your logbook stays on the phone.
+
+## Free, and donationware
+
+The program is free. No trial, no key, no countdown. If it earns its place
+at the track, you can send a little.
+
+Venmo: [@Davew41](https://account.venmo.com/u/Davew41)
+
+## Support
+
+BETA: early testing build. If something looks wrong, report the screen name
+and what you typed. Your data folder (`DW Riders Log Data` beside the program)
+is the logbook - back it up with MY LOG > EXPORT BACKUP before testing
+anything you are unsure about.
+
+Source code is **not** published in this repo - binaries only.
