@@ -6,7 +6,7 @@ Everything stays on your own device. No account, no cloud, no internet. Add your
 
 ## Download
 
-Go to [Releases](../../releases/latest) and take **`DW_RIDERS_LOG_Setup_BETA_0.01.zip`** ([direct link](https://github.com/davew41-beep/riders-log/releases/download/beta-0.01/DW_RIDERS_LOG_Setup_BETA_0.01.zip)).
+Go to [Releases](../../releases/tag/beta-0.01) and take **`DW_RIDERS_LOG_Setup_BETA_0.01.zip`** ([direct link](https://github.com/davew41-beep/riders-log/releases/download/beta-0.01/DW_RIDERS_LOG_Setup_BETA_0.01.zip)).
 
 1. Unzip it.
 2. Run the setup inside.
