@@ -4,20 +4,6 @@ Free Windows and Android logbook for **any** kind of riding: motocross, supercro
 
 Everything stays on your own device. No account, no cloud, no internet. Add your own tracks, bikes, classes and events - type it once, pick it forever.
 
-## Download
-
-Go to [Releases](../../releases/tag/beta-0.01) and take **`DW_RIDERS_LOG_Setup_BETA_0.01.zip`** ([direct link](https://github.com/davew41-beep/riders-log/releases/download/beta-0.01/DW_RIDERS_LOG_Setup_BETA_0.01.zip)).
-
-1. Unzip it.
-2. Run the setup inside.
-3. Start DW RIDERS LOG and log your first day.
-
-Android: take **`DW_Riders_Log_BETA_0.01.apk`** ([direct link](https://github.com/davew41-beep/riders-log/releases/download/beta-0.01/DW_Riders_Log_BETA_0.01.apk)). Copy it to your phone and allow install from this source in Android settings.
-
-**A note about the blue box.** Windows may say "Windows protected your PC" because this is a small free app with no paid certificate. Click **More info**, then **Run anyway**. That is normal.
-
-Fresh installs start completely blank: no riders, bikes, sponsors or dollars - just the starter list of 47 tracks. Your data lives in a `DW Riders Log Data` folder beside the program. Back that folder up (or use MY LOG > EXPORT BACKUP inside the app). Uninstall asks about backing up that folder first and shows you the path - it never deletes your logbook on its own.
-
 ## What it does
 
 - **Race / Practice / Training days** in a simple flow: Track and fees, then Riders and bikes, then Notes and repairs, then Close out. One rider can race many classes on one day; big families with 8 riders x 4 classes just work.
@@ -36,6 +22,20 @@ Fresh installs start completely blank: no riders, bikes, sponsors or dollars - j
 ![Fees and costs](screenshots/03-fees-costs.jpg)
 ![Race day riders and bikes](screenshots/04-race-riders.jpg)
 ![Costs dashboard](screenshots/05-costs-dashboard.jpg)
+
+## Download
+
+Go to [Releases](../../releases/tag/beta-0.01) and take **`DW_RIDERS_LOG_Setup_BETA_0.01.zip`** ([direct link](https://github.com/davew41-beep/riders-log/releases/download/beta-0.01/DW_RIDERS_LOG_Setup_BETA_0.01.zip)).
+
+1. Unzip it.
+2. Run the setup inside.
+3. Start DW RIDERS LOG and log your first day.
+
+Android: take **`DW_Riders_Log_BETA_0.01.apk`** ([direct link](https://github.com/davew41-beep/riders-log/releases/download/beta-0.01/DW_Riders_Log_BETA_0.01.apk)). Copy it to your phone and allow install from this source in Android settings.
+
+**A note about the blue box.** Windows may say "Windows protected your PC" because this is a small free app with no paid certificate. Click **More info**, then **Run anyway**. That is normal.
+
+Fresh installs start completely blank: no riders, bikes, sponsors or dollars - just the starter list of 47 tracks. Your data lives in a `DW Riders Log Data` folder beside the program. Back that folder up (or use MY LOG > EXPORT BACKUP inside the app). Uninstall asks about backing up that folder first and shows you the path - it never deletes your logbook on its own.
 
 ## Donate
 
